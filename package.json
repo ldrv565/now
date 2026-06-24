@@ -28,7 +28,7 @@
     "three": "^0.113.2"
   },
   "devDependencies": {
-    "@babel/core": "7.4.5",
+    "@babel/core": "7.29.6",
     "@babel/plugin-proposal-class-properties": "7.4.4",
     "@babel/plugin-proposal-decorators": "7.4.4",
     "@babel/plugin-proposal-optional-chaining": "7.2.0",
